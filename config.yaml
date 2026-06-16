@@ -1,0 +1,15 @@
+# eMAG Feed Generator Configuration
+# This file is meant to be easily editable by anyone.
+
+settings:
+  brand_name: "Portwest"
+  min_stock_buffer: 5
+
+categories:
+  "Industria Alimentara": "1001"
+  "Imbracaminte de Lucru": "1002"
+  "Incaltaminte de Protectie": "1003"
+  "Manusi": "1004"
+  "Protectia Capului": "1005"
+  "Protectie la Inaltime": "1006"
+  "DEFAULT": "9999"

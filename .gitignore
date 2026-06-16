@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+logs/
+.agent/
+_bmad/
+_bmad-output/
+bmad-output/
+bmads/
+design-artifacts/
